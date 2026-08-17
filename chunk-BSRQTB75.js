@@ -1,0 +1,1 @@
+import{Db as o,Eb as p,Yb as s,ib as n}from"./chunk-R2TWSCW4.js";import"./chunk-UPVQZ676.js";var a=class e{static \u0275fac=function(t){return new(t||e)};static \u0275cmp=n({type:e,selectors:[["vtf-not-found"]],decls:2,vars:0,template:function(t,m){t&1&&(o(0,"p"),s(1,"not-found works!"),p())},encapsulation:2})};export{a as NotFoundComponent};
